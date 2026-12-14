@@ -1,0 +1,10 @@
+# Ready-to-run configuration for `dart run flutter_launcher_icons`
+# (Native Android adaptive & legacy icons have already been pre-generated from
+# these exact source PNGs so offline builds work out of the box.)
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/branding/app_icon.png"
+  adaptive_icon_background: "#CFF5E7"
+  adaptive_icon_foreground: "assets/branding/app_icon_foreground.png"
+  min_sdk_android: 21

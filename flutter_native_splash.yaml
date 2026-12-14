@@ -1,0 +1,13 @@
+# Ready-to-run configuration for `dart run flutter_native_splash:create`
+# (Native Android pre-12 & Android 12+ splash drawables/styles have already
+# been pre-generated so offline builds work out of the box.)
+flutter_native_splash:
+  android: true
+  ios: false
+  web: false
+  color: "#CFF5E7"
+  image: "assets/branding/splash_logo.png"
+  android_12:
+    color: "#CFF5E7"
+    image: "assets/branding/splash_logo.png"
+    icon_background_color: "#CFF5E7"
